@@ -7,6 +7,7 @@ package com.jhappy.wbutil.jdt;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import java.util.regex.Matcher;
 
 import org.eclipse.core.resources.IProject;
 import org.eclipse.core.resources.ProjectScope;
@@ -97,7 +98,11 @@ public class NonVisualBeanSorter {
                         int length = javadoc.getLength();
 
                         String oldComment = doc.get(offset, length);
-                        String newComment = oldComment.replaceAll("location=\\d+,\\d+", "location=" + nx + "," + ny);
+                        String replacement = "location=" + nx + "," + ny;
+                        String newComment = oldComment.replaceAll(
+                            "location=-?\\d+,\\s*-?\\d+",
+                            Matcher.quoteReplacement(replacement)
+                        );
 
                         if (!oldComment.equals(newComment)) {
                             multiEdit.addChild(new ReplaceEdit(offset, length, newComment));
