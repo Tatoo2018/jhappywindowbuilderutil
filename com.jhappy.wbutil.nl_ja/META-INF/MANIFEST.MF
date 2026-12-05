@@ -6,5 +6,5 @@ Eclipse-BundleShape: jar
 Bundle-Vendor: JHAPPY
 Fragment-Host: com.jhappy.wbutil;bundle-version="0.0.1"
 Automatic-Module-Name: com.jhappy.wbutil.nl.ja
-Bundle-RequiredExecutionEnvironment: JavaSE-17
+Bundle-RequiredExecutionEnvironment: JavaSE-21
 Bundle-SymbolicName: com.jhappy.wbutil.nl_ja
