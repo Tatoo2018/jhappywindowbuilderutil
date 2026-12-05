@@ -5,22 +5,23 @@
 
     <groupId>jhappywbutil</groupId>
     <artifactId>jhappy.wbutil.parent</artifactId>
-    <version>0.0.2-SNAPSHOT</version>
+    <version>0.0.3-SNAPSHOT</version>
     <packaging>pom</packaging>
 
         <properties>
         <tycho-version>5.0.4</tycho-version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-          <maven.compiler.release>17</maven.compiler.release>
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
+          <maven.compiler.release>21</maven.compiler.release>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
     </properties>
 
 
     <modules>
         <module>com.jhappy.wbutil</module>
         <module>com.jhappy.wbutil.nl_ja</module>
-         <module>com.jhappy.wbutil.nl_zh</module>
+        <module>com.jhappy.wbutil.nl_zh</module>
+        <module>com.jhappy.wbutil.test</module>
         <module>com.jhappy.wbutil.feature</module>
         <module>com.jhappy.wbutil.updatesite</module>
 

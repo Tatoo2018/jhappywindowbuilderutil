@@ -4,7 +4,11 @@ import org.eclipse.jface.preference.IPreferenceStore;
 
 import com.jhappy.wbutil.constants.PreferenceConstants;
 
+/**
+ * 
+ */
 public class PreferenceInitializer extends AbstractPreferenceInitializer {
+	
     @Override
     public void initializeDefaultPreferences() {
       

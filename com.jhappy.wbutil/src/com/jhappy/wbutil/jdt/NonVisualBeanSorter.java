@@ -85,9 +85,7 @@ public class NonVisualBeanSorter {
                     MultiTextEdit multiEdit = new MultiTextEdit();
 
                     for (int i = 0; i < beans.size(); i++) {
-                        // ★ 行数（rows）に基づいた新しい計算式
-                        // i / rows = 現在の列番号
-                        // i % rows = 現在の行番号
+                      
                         int nx = startX + (i / rows) * gapX;
                         int ny = startY + (i % rows) * gapY;
 
@@ -122,8 +120,12 @@ public class NonVisualBeanSorter {
         }
     }
 
-    //
-    private static List<NonVisualBeanData> extractNonVisualBeansComment(CompilationUnit cu) {
+    /**
+     * 
+     * @param cu
+     * @return
+     */
+    public static List<NonVisualBeanData> extractNonVisualBeansComment(CompilationUnit cu) {
         List<NonVisualBeanData> beans = new ArrayList<>();
         cu.accept(new ASTVisitor() {
             @Override
